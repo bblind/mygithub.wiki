@@ -24,6 +24,24 @@ _**功能： 让关注点代码与业务代码分离！**_
 
 2） bean.xml中引入aop名称空间
 
+`````````
+
+<?xml version="1.0" encoding="UTF-8"?>
+  <beans xmlns="http://www.springframework.org/schema/beans"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:context="http://www.springframework.org/schema/context"
+      xmlns:aop="http://www.springframework.org/schema/aop"
+      xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+          http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-4.3.xsd
+          http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-4.3.xsd">
+      <!-- 开启注解扫描 -->
+     <context:component-scan base-package="com.ddjf.c"/>
+     <!-- 开启aop注解方式，此步骤不能少，这样java类中的aop注解才会生效 -->
+     <aop:aspectj-autoproxy/>
+ </beans>
+
+`````````
+
 3） 开启aop注解
 
 4） 使用注解
